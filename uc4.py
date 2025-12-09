@@ -19,7 +19,7 @@ def uc4():
 
         print("Position:", position)
 
-    print("🎉 Player reached 100 (UC4)")
+    print(" Player reached 100 (UC4)")
 
 if __name__ == "__main__":
     uc4()
